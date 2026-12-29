@@ -1,0 +1,39 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "京都大學附屬圖書館藏《寺請状之事（平井弥助家族共）》京都日蓮宗寺請文書（明治六年，RB00029185） / A Nichiren temple certificate for Hirai Yasuke and his household in Kyoto, April 1873 (Kyoto University Main Library, RB00029185)",
+  "version": "0.2.0",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "message": "請引用版本、影幅和欄號。 Cite version, canvas and column ID.",
+  "keywords": [
+    "本妙院",
+    "日蓮宗",
+    "平井弥助",
+    "Nichiren Buddhism",
+    "京都町方文書",
+    "京都大學附屬圖書館",
+    "明治時代",
+    "戶籍史",
+    "寺請制度",
+    "日本社會史",
+    "日文手稿",
+    "數位人文",
+    "Kyoto town documents",
+    "Temple registration",
+    "Meiji Japan",
+    "Japanese manuscripts",
+    "Historical demography",
+    "Kyoto University Main Library",
+    "Digital humanities",
+    "TEI P5"
+  ],
+  "license": "CC-BY-4.0",
+  "abstract": "A small line beside the name of Hirai Yasuke extends the certificate to his household. This untitled sheet, dated April 1873, concentrates the address, status, attestation and temple signature on its right half. The transcription locates the smaller writing on either side of the name and distinguishes the signature from the round seal. Column notes record competing readings of street and temple names.",
+  "url": "https://github.com/poplolioi11/kyoto-machikata-hirai-yasuke-1873-rb00029185"
+}
